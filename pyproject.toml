@@ -1,17 +1,41 @@
 [project]
-name="mkt-supply-agent"
-version="0.1.0"
-requires-python=">=3.11"
-dependencies=["fastapi>=0.115","uvicorn>=0.30","pydantic>=2","langgraph>=1","mcp>=1.12,<2","scipy>=1.13","numpy>=1.26","httpx>=0.27","plotly>=5","PyYAML>=6","rank-bm25>=0.2","sentence-transformers>=4","jsonschema>=4.20"]
-[tool.pytest.ini_options]
-pythonpath=["."]
-testpaths=["tests"]
-[build-system]
-requires=["setuptools>=68"]
-build-backend="setuptools.build_meta"
-[tool.setuptools.packages.find]
-include=["supply*","evaluation*","scripts*"]
-[project.optional-dependencies]
-dev=["pytest>=8"]
-gurobi=["gurobipy>=13,<14"]
+name = "mkt-supply-agent"
+version = "0.1.0"
+description = "Structured supply-chain modeling agent with MILP verification"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30,<1",
+    "pydantic>=2,<3",
+    "langgraph>=1,<2",
+    "mcp==1.30.0",
+    "httpx>=0.27,<1",
+    "numpy>=1.26,<3",
+    "rank-bm25>=0.2",
+    "PyYAML>=6",
+    "python-dotenv>=1,<2",
+    "scipy>=1.13",
+    "plotly>=5",
+    "jsonschema>=4.20",
+]
 
+[project.optional-dependencies]
+retrieval = ["sentence-transformers>=4"]
+dev = ["pytest>=8", "scipy>=1.13", "scikit-learn>=1.5", "jsonschema>=4.20"]
+gurobi = ["gurobipy>=13,<14"]
+
+[project.urls]
+Repository = "https://github.com/xuefu222/mkt-supply-agent"
+Issues = "https://github.com/xuefu222/mkt-supply-agent/issues"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["supply*", "evaluation*", "scripts*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

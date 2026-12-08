@@ -1,26 +1,3 @@
-async function readSSE(response, onEvent) {
-  if (!response.ok) {
-    let detail = "请求失败";
-    try { detail = (await response.json()).detail || detail; } catch {}
-    throw new Error(detail);
-  }
-  const reader = response.body.getReader();
-  const decoder = new TextDecoder();
-  let pending = "";
-  for (;;) {
-    const { value, done } = await reader.read();
-    if (done) break;
-    pending += decoder.decode(value, { stream: true });
-    let end;
-    while ((end = pending.indexOf("\n\n")) >= 0) {
-      const block = pending.slice(0, end);
-      pending = pending.slice(end + 2);
-      const text = block.split("\n").filter(x => x.startsWith("data: ")).map(x => x.slice(6)).join("\n");
-      if (text) onEvent(JSON.parse(text));
-    }
-  }
-}
-
 const $ = id => document.getElementById(id);
 function node(tag, text, cls) {
   const n = document.createElement(tag);
@@ -168,6 +145,7 @@ async function run(followup) {
         show(d);
         if (d.ir && Object.keys(d.ir).length) {
           history.push({ role: "user", content: q }, { role: "assistant", content: JSON.stringify(d.ir) });
+          history = history.slice(-10);
         }
         message("求解状态：" + (d.solution?.status || d.status));
       }
@@ -186,12 +164,15 @@ $("followup").onclick = () => run(true);
 
 $("relax").onclick = async () => {
   if (!current) return;
+  $("relax").disabled = true;
+  try {
   const r = await fetch("/tasks/" + current.task_id + "/relax", {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", "X-Admin-Token": $("admin").value },
     body: JSON.stringify({
       constraint_ids: $("relax-ids").value.split(",").map(s => s.trim()).filter(Boolean),
       percentage: 0.25,
+      ...authPayload(),
     }),
   });
   const d = await r.json();
@@ -200,6 +181,11 @@ $("relax").onclick = async () => {
     message("已按批准约束放宽 25% 并重新求解：" + (d.solution?.status || "完成"));
   } else {
     message(d.detail || "松弛重算失败", "error");
+  }
+  } catch (e) {
+    message("松弛重算未完成：" + e.message, "error");
+  } finally {
+    $("relax").disabled = false;
   }
 };
 

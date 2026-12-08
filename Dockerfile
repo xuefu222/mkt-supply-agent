@@ -24,7 +24,8 @@ COPY web ./web
 # Install CPU-only PyTorch, build seeded synthetic DB/dataset, download BGE-small-zh, and pre-build vector cache
 RUN mkdir -p /app/data /app/runtime /app/logs \
     && python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch \
-    && python -m pip install --no-cache-dir . \
+    && python -m pip install --no-cache-dir ".[retrieval]" \
+    && python -m supply.deployment_check \
     && python -m supply.dataset \
     && python -c "from huggingface_hub import snapshot_download; \
         snapshot_download('BAAI/bge-small-zh-v1.5', local_dir='/app/models/bge-small-zh-v1.5')" \

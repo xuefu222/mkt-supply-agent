@@ -18,7 +18,7 @@ async def batch(variant,mode,repairs,output_dir,cases,limit=None,concurrency=4):
         "dataset_sha256":hashlib.sha256(json.dumps(cases[:limit],sort_keys=True,ensure_ascii=False).encode()).hexdigest(),
         "source_sha256":{name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in ("supply/agent.py","supply/llm.py","supply/solver.py","supply/experience.py","evaluation/code_baseline.py")}}
     metadata=path.with_suffix(".meta.json")
-    if metadata.exists() and json.loads(metadata.read_text())!=fingerprint:raise ValueError("Experiment configuration changed; use a new output directory")
+    if metadata.exists() and json.loads(metadata.read_text(encoding="utf-8"))!=fingerprint:raise ValueError("Experiment configuration changed; use a new output directory")
     if path.exists() and not metadata.exists():raise ValueError("Existing rows have no configuration fingerprint")
     metadata.write_text(json.dumps(fingerprint,indent=2),encoding="utf8")
     existing=[json.loads(x) for x in path.read_text(encoding="utf8").splitlines()] if path.exists() else []
@@ -45,7 +45,7 @@ async def batch(variant,mode,repairs,output_dir,cases,limit=None,concurrency=4):
 
 def diagnose(output_dir):
     path=Path(output_dir)/"E2_iis.jsonl"
-    rows=[json.loads(x) for x in path.read_text().splitlines()] if path.exists() else []
+    rows=[json.loads(x) for x in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
     done={r["id"] for r in rows}
     for task in read("test120.jsonl"):
         if task["category"]!="S4":continue

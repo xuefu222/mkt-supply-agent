@@ -15,7 +15,7 @@ class BudgetStop(TrainerCallback):
         if stopped:control.should_save=True;control.should_training_stop=True
         return control
 def main(args):
-    config=yaml.safe_load(Path(args.config).read_text());out=Path(config["output_dir"]);out.mkdir(parents=True,exist_ok=True)
+    config=yaml.safe_load(Path(args.config).read_text(encoding="utf-8"));out=Path(config["output_dir"]);out.mkdir(parents=True,exist_ok=True)
     status=out/"budget_status.json"
     # Verify reference is the frozen SFT policy for preference training, not the unadapted model.
     if config["stage"]=="dpo":
@@ -28,7 +28,7 @@ def main(args):
         tokenizer=AutoTokenizer.from_pretrained(config["model_name_or_path"],trust_remote_code=False)
         counts=[]
         for name in ("sft_train","sft_valid"):
-            rows=json.loads((ROOT/"training/data"/(name+".json")).read_text())
+            rows=json.loads((ROOT/"training/data"/(name+".json")).read_text(encoding="utf-8"))
             for row in rows:
                 messages=[{"role":"user","content":row["instruction"]+"\n"+row["input"]},{"role":"assistant","content":row["output"]}]
                 counts.append(len(tokenizer.apply_chat_template(messages,tokenize=True)))
@@ -47,7 +47,7 @@ def main(args):
     run_exp(args=config,callbacks=[BudgetStop(min(time.time()+args.hours*3600,args.deadline),status)])
     saved=out/"adapter_model.safetensors"
     result={"stage":config["stage"],"dataset":config["dataset"],"elapsed_seconds":time.time()-started,
-            "adapter_saved":saved.exists(),"status":json.loads(status.read_text()) if status.exists() else None}
+            "adapter_saved":saved.exists(),"status":json.loads(status.read_text(encoding="utf-8")) if status.exists() else None}
     if saved.exists():result["adapter_sha256"]=hashlib.sha256(saved.read_bytes()).hexdigest()
     (out/"training_completion.json").write_text(json.dumps(result,indent=2));print(json.dumps(result),flush=True)
 if __name__=="__main__":

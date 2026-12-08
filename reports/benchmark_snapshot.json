@@ -1,0 +1,3366 @@
+{
+  "source_run": "run_20261206",
+  "scope": "Historical aggregates, not new evaluation; full per-request logs and model weights are not included.",
+  "sources": {
+    "canonical_infeasible_audit.json": {
+      "sha256": "f9a6f8cfc2781d776772ac134cfb97dc2e74dbc0cb55973c76c14b347f7555e0",
+      "data": {
+        "scope": "Supplemental exact rational canonical-row equivalence for S4, including variable bounds and objective direction. No claims of complete algebraic equivalence. Primary JSONL scores remain unchanged.",
+        "variants": {
+          "mkt/E1_code": {
+            "n": 120,
+            "primary_correct": 0,
+            "canonical_correct": 0,
+            "canonical_accuracy": 0.0,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": false,
+                "canonical_correct": false
+              }
+            ]
+          },
+          "mkt/E1_ir": {
+            "n": 120,
+            "primary_correct": 43,
+            "canonical_correct": 62,
+            "canonical_accuracy": 0.5166666666666667,
+            "rescued_ids": [
+              "test-S4-100100",
+              "test-S4-100101",
+              "test-S4-100102",
+              "test-S4-100103",
+              "test-S4-100104",
+              "test-S4-100105",
+              "test-S4-100106",
+              "test-S4-100108",
+              "test-S4-100109",
+              "test-S4-100110",
+              "test-S4-100111",
+              "test-S4-100112",
+              "test-S4-100113",
+              "test-S4-100114",
+              "test-S4-100115",
+              "test-S4-100116",
+              "test-S4-100117",
+              "test-S4-100118",
+              "test-S4-100119"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E1_rag": {
+            "n": 120,
+            "primary_correct": 115,
+            "canonical_correct": 117,
+            "canonical_accuracy": 0.975,
+            "rescued_ids": [
+              "test-S4-100111",
+              "test-S4-100116"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E1_repair1": {
+            "n": 120,
+            "primary_correct": 118,
+            "canonical_correct": 120,
+            "canonical_accuracy": 1.0,
+            "rescued_ids": [
+              "test-S4-100111",
+              "test-S4-100116"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E1_repair2": {
+            "n": 120,
+            "primary_correct": 118,
+            "canonical_correct": 120,
+            "canonical_accuracy": 1.0,
+            "rescued_ids": [
+              "test-S4-100111",
+              "test-S4-100116"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E1_repair3": {
+            "n": 120,
+            "primary_correct": 118,
+            "canonical_correct": 120,
+            "canonical_accuracy": 1.0,
+            "rescued_ids": [
+              "test-S4-100111",
+              "test-S4-100116"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_dpo": {
+            "n": 120,
+            "primary_correct": 120,
+            "canonical_correct": 120,
+            "canonical_accuracy": 1.0,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_dpo_sample0": {
+            "n": 120,
+            "primary_correct": 100,
+            "canonical_correct": 100,
+            "canonical_accuracy": 0.8333333333333334,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_dpo_sample1": {
+            "n": 120,
+            "primary_correct": 117,
+            "canonical_correct": 117,
+            "canonical_accuracy": 0.975,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_dpo_sample2": {
+            "n": 120,
+            "primary_correct": 120,
+            "canonical_correct": 120,
+            "canonical_accuracy": 1.0,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_qwen-base": {
+            "n": 120,
+            "primary_correct": 42,
+            "canonical_correct": 61,
+            "canonical_accuracy": 0.5083333333333333,
+            "rescued_ids": [
+              "test-S4-100100",
+              "test-S4-100101",
+              "test-S4-100102",
+              "test-S4-100103",
+              "test-S4-100104",
+              "test-S4-100105",
+              "test-S4-100106",
+              "test-S4-100108",
+              "test-S4-100109",
+              "test-S4-100110",
+              "test-S4-100111",
+              "test-S4-100112",
+              "test-S4-100113",
+              "test-S4-100114",
+              "test-S4-100115",
+              "test-S4-100116",
+              "test-S4-100117",
+              "test-S4-100118",
+              "test-S4-100119"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_qwen-base_sample0": {
+            "n": 120,
+            "primary_correct": 61,
+            "canonical_correct": 80,
+            "canonical_accuracy": 0.6666666666666666,
+            "rescued_ids": [
+              "test-S4-100102",
+              "test-S4-100100",
+              "test-S4-100101",
+              "test-S4-100103",
+              "test-S4-100104",
+              "test-S4-100105",
+              "test-S4-100106",
+              "test-S4-100107",
+              "test-S4-100108",
+              "test-S4-100109",
+              "test-S4-100110",
+              "test-S4-100111",
+              "test-S4-100115",
+              "test-S4-100113",
+              "test-S4-100116",
+              "test-S4-100114",
+              "test-S4-100118",
+              "test-S4-100119",
+              "test-S4-100117"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100100",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_qwen-base_sample1": {
+            "n": 120,
+            "primary_correct": 55,
+            "canonical_correct": 74,
+            "canonical_accuracy": 0.6166666666666667,
+            "rescued_ids": [
+              "test-S4-100100",
+              "test-S4-100101",
+              "test-S4-100102",
+              "test-S4-100103",
+              "test-S4-100104",
+              "test-S4-100105",
+              "test-S4-100106",
+              "test-S4-100108",
+              "test-S4-100109",
+              "test-S4-100110",
+              "test-S4-100111",
+              "test-S4-100112",
+              "test-S4-100113",
+              "test-S4-100114",
+              "test-S4-100116",
+              "test-S4-100115",
+              "test-S4-100117",
+              "test-S4-100118",
+              "test-S4-100119"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_qwen-base_sample2": {
+            "n": 120,
+            "primary_correct": 47,
+            "canonical_correct": 63,
+            "canonical_accuracy": 0.525,
+            "rescued_ids": [
+              "test-S4-100100",
+              "test-S4-100101",
+              "test-S4-100102",
+              "test-S4-100103",
+              "test-S4-100105",
+              "test-S4-100106",
+              "test-S4-100108",
+              "test-S4-100109",
+              "test-S4-100110",
+              "test-S4-100111",
+              "test-S4-100112",
+              "test-S4-100114",
+              "test-S4-100115",
+              "test-S4-100117",
+              "test-S4-100118",
+              "test-S4-100119"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_rft": {
+            "n": 120,
+            "primary_correct": 120,
+            "canonical_correct": 120,
+            "canonical_accuracy": 1.0,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_rft_sample0": {
+            "n": 120,
+            "primary_correct": 96,
+            "canonical_correct": 96,
+            "canonical_accuracy": 0.8,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_rft_sample1": {
+            "n": 120,
+            "primary_correct": 110,
+            "canonical_correct": 110,
+            "canonical_accuracy": 0.9166666666666666,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_rft_sample2": {
+            "n": 120,
+            "primary_correct": 117,
+            "canonical_correct": 119,
+            "canonical_accuracy": 0.9916666666666667,
+            "rescued_ids": [
+              "test-S4-100117",
+              "test-S4-100119"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_sft": {
+            "n": 120,
+            "primary_correct": 116,
+            "canonical_correct": 117,
+            "canonical_accuracy": 0.975,
+            "rescued_ids": [
+              "test-S4-100119"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_sft_sample0": {
+            "n": 120,
+            "primary_correct": 94,
+            "canonical_correct": 96,
+            "canonical_accuracy": 0.8,
+            "rescued_ids": [
+              "test-S4-100104",
+              "test-S4-100111"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_sft_sample1": {
+            "n": 120,
+            "primary_correct": 104,
+            "canonical_correct": 106,
+            "canonical_accuracy": 0.8833333333333333,
+            "rescued_ids": [
+              "test-S4-100104",
+              "test-S4-100111"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": true,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E3_sft_sample2": {
+            "n": 120,
+            "primary_correct": 110,
+            "canonical_correct": 114,
+            "canonical_accuracy": 0.95,
+            "rescued_ids": [
+              "test-S4-100102",
+              "test-S4-100103",
+              "test-S4-100106",
+              "test-S4-100119"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": true,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          },
+          "mkt/E4_guided": {
+            "n": 30,
+            "primary_correct": 24,
+            "canonical_correct": 24,
+            "canonical_accuracy": 0.8,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": []
+          },
+          "mkt/E4_standard": {
+            "n": 30,
+            "primary_correct": 25,
+            "canonical_correct": 25,
+            "canonical_accuracy": 0.8333333333333334,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": []
+          },
+          "mkt_extra/E1_code_api_reference": {
+            "n": 120,
+            "primary_correct": 11,
+            "canonical_correct": 11,
+            "canonical_accuracy": 0.09166666666666666,
+            "rescued_ids": [],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": false
+              }
+            ]
+          },
+          "mkt_extra/E1_ir_repair3": {
+            "n": 120,
+            "primary_correct": 43,
+            "canonical_correct": 62,
+            "canonical_accuracy": 0.5166666666666667,
+            "rescued_ids": [
+              "test-S4-100100",
+              "test-S4-100101",
+              "test-S4-100102",
+              "test-S4-100103",
+              "test-S4-100104",
+              "test-S4-100105",
+              "test-S4-100106",
+              "test-S4-100108",
+              "test-S4-100109",
+              "test-S4-100110",
+              "test-S4-100111",
+              "test-S4-100112",
+              "test-S4-100113",
+              "test-S4-100114",
+              "test-S4-100115",
+              "test-S4-100116",
+              "test-S4-100117",
+              "test-S4-100118",
+              "test-S4-100119"
+            ],
+            "invalidated_ids": [],
+            "S4": [
+              {
+                "id": "test-S4-100100",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100101",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100102",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100103",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100104",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100105",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100107",
+                "primary_correct": false,
+                "canonical_correct": false
+              },
+              {
+                "id": "test-S4-100106",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100108",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100109",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100110",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100111",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100112",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100113",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100114",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100115",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100116",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100117",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100118",
+                "primary_correct": false,
+                "canonical_correct": true
+              },
+              {
+                "id": "test-S4-100119",
+                "primary_correct": false,
+                "canonical_correct": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "mkt/E1_code_summary.json": {
+      "sha256": "59e338a44280db9694599fa3552dbaa25cc6afe344ea439b30d4af3f46076ab8",
+      "data": {
+        "n": 120,
+        "exec_rate": 0.0,
+        "first_exec_rate": 0.0,
+        "schema_valid_rate": 0.0,
+        "feasible_rate": 0.0,
+        "opt_1pct": 0.0,
+        "accuracy": 0.0,
+        "constraint_f1": 0.0,
+        "mean_repairs": 0.0,
+        "p95_ms": 9810.92090154998,
+        "mean_total_tokens": 584.475
+      }
+    },
+    "mkt/E1_ir_summary.json": {
+      "sha256": "d2b7c6e86a4649e210abc369fe435ad93f0a75e26eb01bde05fa6362d3e9f2a8",
+      "data": {
+        "n": 120,
+        "exec_rate": 0.7333333333333333,
+        "first_exec_rate": 0.7333333333333333,
+        "schema_valid_rate": 0.7333333333333333,
+        "feasible_rate": 0.45,
+        "opt_1pct": 0.43,
+        "accuracy": 0.35833333333333334,
+        "constraint_f1": 0.3573809523809524,
+        "mean_repairs": 0.0,
+        "p95_ms": 14722.474385611713,
+        "mean_total_tokens": 1316.375
+      }
+    },
+    "mkt/E1_rag_summary.json": {
+      "sha256": "46ec3c7b6237724fb20c85f44932b1a24933cf954ef5bc02845e75c41b204f99",
+      "data": {
+        "n": 120,
+        "exec_rate": 0.975,
+        "first_exec_rate": 0.975,
+        "schema_valid_rate": 0.975,
+        "feasible_rate": 0.97,
+        "opt_1pct": 0.97,
+        "accuracy": 0.9583333333333334,
+        "constraint_f1": 0.9383333333333334,
+        "mean_repairs": 0.0,
+        "p95_ms": 17496.643371647224,
+        "mean_total_tokens": 2294.5833333333335
+      }
+    },
+    "mkt/E1_repair1_summary.json": {
+      "sha256": "3949f937d5ea985346d143a7d5fa1f6e3b1102b5d2ea31dbb6244b03a82a6f37",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 1.0,
+        "opt_1pct": 1.0,
+        "accuracy": 0.9833333333333333,
+        "constraint_f1": 0.9633333333333333,
+        "mean_repairs": 0.0,
+        "p95_ms": 13187.779300659891,
+        "mean_total_tokens": 2347.225
+      }
+    },
+    "mkt/E1_repair2_summary.json": {
+      "sha256": "d816d5ef63d0b0a4d69c8757da8cc3a636a69a5ec83f75a8f6e36017d3bfc88c",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 1.0,
+        "opt_1pct": 1.0,
+        "accuracy": 0.9833333333333333,
+        "constraint_f1": 0.9633333333333333,
+        "mean_repairs": 0.0,
+        "p95_ms": 13230.383693613107,
+        "mean_total_tokens": 2347.266666666667
+      }
+    },
+    "mkt/E1_repair3_summary.json": {
+      "sha256": "e8f1e1c176534bca2c943e440c69ca308c9d5c9ddfba4e443ec808a9a7dfb83a",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 1.0,
+        "opt_1pct": 1.0,
+        "accuracy": 0.9833333333333333,
+        "constraint_f1": 0.9633333333333333,
+        "mean_repairs": 0.0,
+        "p95_ms": 13158.289223769674,
+        "mean_total_tokens": 2347.225
+      }
+    },
+    "mkt/E2_summary.json": {
+      "sha256": "3ee5f084a7d8a3d231b27b74efe8eae432268e8ba9a38681fc8ee23d4d94eb71",
+      "data": {
+        "n": 20,
+        "iis_f1": 1.0,
+        "one_relax_feasible": 1.0,
+        "objective_retention": "undefined for infeasible original problems"
+      }
+    },
+    "mkt/E3_dpo_pass3.json": {
+      "sha256": "16647c697c261ef0099b8e41d4b52a53150a3c596ee3aae44537712d028804c3",
+      "data": {
+        "n": 120,
+        "temperature": 0.6,
+        "sampled_pass1": 0.9361111111111111,
+        "sampled_pass3": 1.0,
+        "definition": "at least one independently seeded correct sample out of 3; not greedy Pass@1"
+      }
+    },
+    "mkt/E3_dpo_sample0_summary.json": {
+      "sha256": "a0480ae4548790e4de598304e609717fb5d0ee2720cfb817d65b786e537b5b68",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.8,
+        "opt_1pct": 0.8,
+        "accuracy": 0.8333333333333334,
+        "constraint_f1": 0.9805555555555556,
+        "mean_repairs": 0.0,
+        "p95_ms": 11843.196779955178,
+        "mean_total_tokens": 1152.6166666666666
+      }
+    },
+    "mkt/E3_dpo_sample1_summary.json": {
+      "sha256": "c299754374efec1fbdc5dc8a3a6d6fc3b691d3c24a32aaa3d62fc87acbba9d98",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.97,
+        "opt_1pct": 0.97,
+        "accuracy": 0.975,
+        "constraint_f1": 0.9861111111111112,
+        "mean_repairs": 0.0,
+        "p95_ms": 10047.999269841239,
+        "mean_total_tokens": 1192.7666666666667
+      }
+    },
+    "mkt/E3_dpo_sample2_summary.json": {
+      "sha256": "240ded1d6c458653041b504b3dc5e6aa751ab24b01d9fb3317a53e157df3c54f",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 1.0,
+        "opt_1pct": 1.0,
+        "accuracy": 1.0,
+        "constraint_f1": 1.0,
+        "mean_repairs": 0.0,
+        "p95_ms": 10146.350897755474,
+        "mean_total_tokens": 1187.4333333333334
+      }
+    },
+    "mkt/E3_dpo_summary.json": {
+      "sha256": "d756cc506976180f4d94b14c1dd528c66dd4af4079316f8d7f47913ce775388b",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 1.0,
+        "opt_1pct": 1.0,
+        "accuracy": 1.0,
+        "constraint_f1": 0.9944444444444446,
+        "mean_repairs": 0.0,
+        "p95_ms": 10091.714940825477,
+        "mean_total_tokens": 1192.5833333333333
+      }
+    },
+    "mkt/E3_qwen-base_pass3.json": {
+      "sha256": "555e7ee2824f410108ecd529c6a54337bd4f9735e402ef6009f8fc1fed67000a",
+      "data": {
+        "n": 120,
+        "temperature": 0.6,
+        "sampled_pass1": 0.4527777777777777,
+        "sampled_pass3": 0.675,
+        "definition": "at least one independently seeded correct sample out of 3; not greedy Pass@1"
+      }
+    },
+    "mkt/E3_qwen-base_sample0_summary.json": {
+      "sha256": "05a6d7f8dfa70c4567315f4ffa17057bb2a733f938bf9c66727656ed79c8d3dd",
+      "data": {
+        "n": 120,
+        "exec_rate": 0.9916666666666667,
+        "first_exec_rate": 0.9916666666666667,
+        "schema_valid_rate": 0.9916666666666667,
+        "feasible_rate": 0.66,
+        "opt_1pct": 0.61,
+        "accuracy": 0.5083333333333333,
+        "constraint_f1": 0.5623232323232323,
+        "mean_repairs": 0.0,
+        "p95_ms": 14637.636803463101,
+        "mean_total_tokens": 1270.3583333333333
+      }
+    },
+    "mkt/E3_qwen-base_sample1_summary.json": {
+      "sha256": "92be6e9bfebb94cca400643a10a3b49ff2923f1790bf1182f967c9af5ad2d988",
+      "data": {
+        "n": 120,
+        "exec_rate": 0.9083333333333333,
+        "first_exec_rate": 0.9083333333333333,
+        "schema_valid_rate": 0.9083333333333333,
+        "feasible_rate": 0.67,
+        "opt_1pct": 0.55,
+        "accuracy": 0.4583333333333333,
+        "constraint_f1": 0.4806565656565657,
+        "mean_repairs": 0.0,
+        "p95_ms": 14483.559657633305,
+        "mean_total_tokens": 1320.2583333333334
+      }
+    },
+    "mkt/E3_qwen-base_sample2_summary.json": {
+      "sha256": "dc91d63237f138266271ac9419689727a026056e2b8307ce7e2dc6f803526dd3",
+      "data": {
+        "n": 120,
+        "exec_rate": 0.9583333333333334,
+        "first_exec_rate": 0.9583333333333334,
+        "schema_valid_rate": 0.9583333333333334,
+        "feasible_rate": 0.53,
+        "opt_1pct": 0.47,
+        "accuracy": 0.39166666666666666,
+        "constraint_f1": 0.5373953823953825,
+        "mean_repairs": 0.0,
+        "p95_ms": 14548.429089551792,
+        "mean_total_tokens": 1300.3
+      }
+    },
+    "mkt/E3_qwen-base_summary.json": {
+      "sha256": "c06e28744fa6347d59f0a65b5644081fc32d8535331d42fc8396e646e8a01a6d",
+      "data": {
+        "n": 120,
+        "exec_rate": 0.725,
+        "first_exec_rate": 0.725,
+        "schema_valid_rate": 0.725,
+        "feasible_rate": 0.44,
+        "opt_1pct": 0.42,
+        "accuracy": 0.35,
+        "constraint_f1": 0.3490981240981242,
+        "mean_repairs": 0.0,
+        "p95_ms": 14644.597517559305,
+        "mean_total_tokens": 1313.9083333333333
+      }
+    },
+    "mkt/E3_rft_pass3.json": {
+      "sha256": "868ff059361662f0b5eade1ff6652c2252eb5a9515554037f6bb06b769db9e4f",
+      "data": {
+        "n": 120,
+        "temperature": 0.6,
+        "sampled_pass1": 0.8972222222222223,
+        "sampled_pass3": 1.0,
+        "definition": "at least one independently seeded correct sample out of 3; not greedy Pass@1"
+      }
+    },
+    "mkt/E3_rft_sample0_summary.json": {
+      "sha256": "341efc8d225c8edacde1ad2118755f56d1ddb42646eb79245ad1736407035221",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.76,
+        "opt_1pct": 0.76,
+        "accuracy": 0.8,
+        "constraint_f1": 0.9372222222222223,
+        "mean_repairs": 0.0,
+        "p95_ms": 11907.393190125003,
+        "mean_total_tokens": 1186.9833333333333
+      }
+    },
+    "mkt/E3_rft_sample1_summary.json": {
+      "sha256": "3b6d47d03de2972e88dc34e97d30ffae64b50ec657098dd0ffaa5598270d9ca5",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.9,
+        "opt_1pct": 0.9,
+        "accuracy": 0.9166666666666666,
+        "constraint_f1": 0.9527777777777778,
+        "mean_repairs": 0.0,
+        "p95_ms": 11954.47228467092,
+        "mean_total_tokens": 1206.4
+      }
+    },
+    "mkt/E3_rft_sample2_summary.json": {
+      "sha256": "53d104195bf7914c78657ab9f0d231285caf5c8299300e11ec9a28660b678b00",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.99,
+        "opt_1pct": 0.99,
+        "accuracy": 0.975,
+        "constraint_f1": 0.9758080808080808,
+        "mean_repairs": 0.0,
+        "p95_ms": 10332.535557774827,
+        "mean_total_tokens": 1197.8916666666667
+      }
+    },
+    "mkt/E3_rft_summary.json": {
+      "sha256": "f39625e67c354283f7e6e0241b4e604c470da6629deb2204154e4d03244fcc2d",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 1.0,
+        "opt_1pct": 1.0,
+        "accuracy": 1.0,
+        "constraint_f1": 0.975,
+        "mean_repairs": 0.0,
+        "p95_ms": 11931.038918206468,
+        "mean_total_tokens": 1200.15
+      }
+    },
+    "mkt/E3_sft_pass3.json": {
+      "sha256": "0d25536bfc3ef39999385a7dc3bbc0da13b09553ee612d08104d1b528ad4ec5f",
+      "data": {
+        "n": 120,
+        "temperature": 0.6,
+        "sampled_pass1": 0.8555555555555556,
+        "sampled_pass3": 0.9916666666666667,
+        "definition": "at least one independently seeded correct sample out of 3; not greedy Pass@1"
+      }
+    },
+    "mkt/E3_sft_sample0_summary.json": {
+      "sha256": "18a436c8f44f143f4b40b80f315bff64938f4a9693116cd1c13bd0c977f5c1c8",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.76,
+        "opt_1pct": 0.76,
+        "accuracy": 0.7833333333333333,
+        "constraint_f1": 0.9237878787878788,
+        "mean_repairs": 0.0,
+        "p95_ms": 12644.478356884792,
+        "mean_total_tokens": 1190.225
+      }
+    },
+    "mkt/E3_sft_sample1_summary.json": {
+      "sha256": "d8cc1d91fd3f1a03558c0281d94ec368593810d8205c48eb720929c636e92f6a",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.86,
+        "opt_1pct": 0.86,
+        "accuracy": 0.8666666666666667,
+        "constraint_f1": 0.9354040404040405,
+        "mean_repairs": 0.0,
+        "p95_ms": 12547.87977640517,
+        "mean_total_tokens": 1208.0166666666667
+      }
+    },
+    "mkt/E3_sft_sample2_summary.json": {
+      "sha256": "606ffdcc162d246f23f0ba7183b2883bdd39cfd5aa1fe68d1df66eb8ac462ae4",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.97,
+        "opt_1pct": 0.97,
+        "accuracy": 0.9166666666666666,
+        "constraint_f1": 0.9412121212121213,
+        "mean_repairs": 0.0,
+        "p95_ms": 10694.384675147012,
+        "mean_total_tokens": 1197.2916666666667
+      }
+    },
+    "mkt/E3_sft_summary.json": {
+      "sha256": "3c8bdc02d380bae7b92380aa8df7cbc35d03604ffe2798ad13c33387a7fd8c58",
+      "data": {
+        "n": 120,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.98,
+        "opt_1pct": 0.98,
+        "accuracy": 0.9666666666666667,
+        "constraint_f1": 0.9453535353535353,
+        "mean_repairs": 0.0,
+        "p95_ms": 12428.804654069245,
+        "mean_total_tokens": 1203.225
+      }
+    },
+    "mkt/E4_guided_summary.json": {
+      "sha256": "1ab6ecc2020fa7a8877421bbe9107ec695e0a5845a9c00cb9d97e187621b3545",
+      "data": {
+        "n": 30,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.8,
+        "opt_1pct": 0.8,
+        "accuracy": 0.8,
+        "constraint_f1": 0.6580086580086578,
+        "mean_repairs": 0.0,
+        "p95_ms": 12434.247581474483,
+        "mean_total_tokens": 1228.8666666666666
+      }
+    },
+    "mkt/E4_off_guided_stream.summary.json": {
+      "sha256": "2a99c3030c26882aec6ee3abc7ee0c78cba7bf96b0ecde7ab5907c60e1a6e512",
+      "data": {
+        "n": 30,
+        "schema_invalid_rate": 0.0,
+        "ttft_p50_ms": 281.88504138961434,
+        "ttft_p95_ms": 297.5121204741299,
+        "latency_p95_ms": 12098.465247964486,
+        "aggregate_output_tokens_per_second": 43.19189854386522,
+        "cache_state": "off",
+        "scope": "sequential warm service, same common system prefix, time-to-first nonempty SSE content; not browser page load"
+      }
+    },
+    "mkt/E4_off_standard_stream.summary.json": {
+      "sha256": "c2f027a4d611f94b1e322ddf119e0b27fb28b30f7f5d8e9b36d085d86232a554",
+      "data": {
+        "n": 30,
+        "schema_invalid_rate": 0.03333333333333333,
+        "ttft_p50_ms": 155.0687146373093,
+        "ttft_p95_ms": 175.4324280656874,
+        "latency_p95_ms": 11834.761954378337,
+        "aggregate_output_tokens_per_second": 43.84188635639041,
+        "cache_state": "off",
+        "scope": "sequential warm service, same common system prefix, time-to-first nonempty SSE content; not browser page load"
+      }
+    },
+    "mkt/E4_on_guided_stream.summary.json": {
+      "sha256": "8e2ce76fa5bbb49e1b9140d926637d4b35b9f4c7803fba1232540d8baa159be0",
+      "data": {
+        "n": 30,
+        "schema_invalid_rate": 0.0,
+        "ttft_p50_ms": 192.3538725823164,
+        "ttft_p95_ms": 258.4550962783394,
+        "latency_p95_ms": 11820.066161081195,
+        "aggregate_output_tokens_per_second": 43.78663733630992,
+        "cache_state": "on",
+        "scope": "sequential warm service, same common system prefix, time-to-first nonempty SSE content; not browser page load"
+      }
+    },
+    "mkt/E4_on_standard_stream.summary.json": {
+      "sha256": "1657311e1833b0d01cd3ef15bc8766553f52e95b779536b064d2a464911c36a5",
+      "data": {
+        "n": 30,
+        "schema_invalid_rate": 0.03333333333333333,
+        "ttft_p50_ms": 83.60842429101467,
+        "ttft_p95_ms": 92.15005598962307,
+        "latency_p95_ms": 11762.372402753681,
+        "aggregate_output_tokens_per_second": 44.387594247940555,
+        "cache_state": "on",
+        "scope": "sequential warm service, same common system prefix, time-to-first nonempty SSE content; not browser page load"
+      }
+    },
+    "mkt/E4_standard_summary.json": {
+      "sha256": "fcd646fe70a9c18defda1f82c7c1c68a81e1b558e7555d2366fbcf2c2cbd0cd4",
+      "data": {
+        "n": 30,
+        "exec_rate": 1.0,
+        "first_exec_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "feasible_rate": 0.8333333333333334,
+        "opt_1pct": 0.8333333333333334,
+        "accuracy": 0.8333333333333334,
+        "constraint_f1": 0.6689177489177488,
+        "mean_repairs": 0.0,
+        "p95_ms": 12100.921823037788,
+        "mean_total_tokens": 1237.9333333333334
+      }
+    },
+    "mkt/OOD_dpo_summary.json": {
+      "sha256": "8e4dbdd5f6e3146f336404cd3600f3035204c35a7c86b45e021ba6757b4edc03",
+      "data": {
+        "n": 30,
+        "exec_rate": 0.9333333333333333,
+        "first_exec_rate": 0.9333333333333333,
+        "schema_valid_rate": 0.9333333333333333,
+        "feasible_rate": 0.06666666666666667,
+        "opt_1pct": 0.06666666666666667,
+        "accuracy": 0.06666666666666667,
+        "constraint_f1": 0.3206349206349205,
+        "mean_repairs": 0.0,
+        "p95_ms": 33270.75718143023,
+        "mean_total_tokens": 1986.3666666666666
+      }
+    },
+    "mkt/OOD_qwen-base_summary.json": {
+      "sha256": "b59475d356236ec816f70becd8786bed5a631b1908369136858f8e0f0921e9a3",
+      "data": {
+        "n": 30,
+        "exec_rate": 0.9666666666666667,
+        "first_exec_rate": 0.9666666666666667,
+        "schema_valid_rate": 0.9666666666666667,
+        "feasible_rate": 0.3,
+        "opt_1pct": 0.3,
+        "accuracy": 0.3,
+        "constraint_f1": 0.4725627515759095,
+        "mean_repairs": 0.0,
+        "p95_ms": 46025.84716100245,
+        "mean_total_tokens": 2081.4666666666667
+      }
+    },
+    "mkt/OOD_rft_summary.json": {
+      "sha256": "cb9f5f86b288d84bb42505901a9c17fe7cdb7cfc4dbbcbb3b5f36e4ba697d0d6",
+      "data": {
+        "n": 30,
+        "exec_rate": 0.8,
+        "first_exec_rate": 0.8,
+        "schema_valid_rate": 0.8,
+        "feasible_rate": 0.16666666666666666,
+        "opt_1pct": 0.16666666666666666,
+        "accuracy": 0.16666666666666666,
+        "constraint_f1": 0.281140228021033,
+        "mean_repairs": 0.0,
+        "p95_ms": 41036.67254392057,
+        "mean_total_tokens": 2020.3666666666666
+      }
+    },
+    "mkt/OOD_sft_summary.json": {
+      "sha256": "a0a5769bbc53fa5841cd8e1223b6c0f139b3b5cdbb16b19b8ace4c04ad3a66c8",
+      "data": {
+        "n": 30,
+        "exec_rate": 0.7,
+        "first_exec_rate": 0.7,
+        "schema_valid_rate": 0.7,
+        "feasible_rate": 0.06666666666666667,
+        "opt_1pct": 0.06666666666666667,
+        "accuracy": 0.06666666666666667,
+        "constraint_f1": 0.2260901027077498,
+        "mean_repairs": 0.0,
+        "p95_ms": 44397.659630700946,
+        "mean_total_tokens": 2036.0666666666666
+      }
+    }
+  }
+}

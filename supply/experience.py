@@ -1,4 +1,5 @@
 """Training-only hybrid example retrieval; evaluation cases never enter the initial index."""
+
 import hashlib
 import json
 import os
@@ -9,8 +10,17 @@ from pathlib import Path
 
 import numpy as np
 from rank_bm25 import BM25Okapi
+from . import demo_guard
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def experience_path():
+    configured = os.getenv("SUPPLY_EXPERIENCE_DB")
+    if configured:
+        return Path(configured)
+    directory = demo_guard.runtime_dir() if demo_guard.public_mode() else ROOT / "data"
+    return directory / "experience.sqlite"
 
 
 def tokens(text):
@@ -37,8 +47,19 @@ def _use_dense() -> bool:
 
 @lru_cache(maxsize=1)
 def training_index():
-    rows = [json.loads(x) for x in (ROOT / "data/train9000.jsonl").read_text(encoding="utf8").splitlines()]
-    records = [{"id": r["id"], "question": r["question"], "ir": r["reference_ir"], "origin": "training"} for r in rows]
+    rows = [
+        json.loads(x)
+        for x in (ROOT / "data/train9000.jsonl").read_text(encoding="utf8").splitlines()
+    ]
+    records = [
+        {
+            "id": r["id"],
+            "question": r["question"],
+            "ir": r["reference_ir"],
+            "origin": "training",
+        }
+        for r in rows
+    ]
     return records, index(records, "train")
 
 
@@ -47,12 +68,16 @@ def index(records, label):
     bm = BM25Okapi([tokens(q) for q in texts])
     if not _use_dense():
         return bm, None
-    digest = hashlib.sha256((os.environ.get("EMBED_MODEL", "") + json.dumps(texts)).encode()).hexdigest()
+    digest = hashlib.sha256(
+        (os.environ.get("EMBED_MODEL", "") + json.dumps(texts)).encode()
+    ).hexdigest()
     path = ROOT / "data" / ("retrieval_" + label + "_" + digest[:12] + ".npy")
     if path.exists():
         matrix = np.load(path, allow_pickle=False)
     else:
-        matrix = encoder().encode(texts, normalize_embeddings=True, batch_size=64, show_progress_bar=False)
+        matrix = encoder().encode(
+            texts, normalize_embeddings=True, batch_size=64, show_progress_bar=False
+        )
         try:
             np.save(path, matrix)
         except OSError:
@@ -63,7 +88,15 @@ def index(records, label):
 @lru_cache(maxsize=8)
 def merged_index(approved):
     original, _ = training_index()
-    extra = [{"id": str(i), "question": q, "ir": json.loads(ir), "origin": "approved_simulator_or_user"} for i, q, ir in approved]
+    extra = [
+        {
+            "id": str(i),
+            "question": q,
+            "ir": json.loads(ir),
+            "origin": "approved_simulator_or_user",
+        }
+        for i, q, ir in approved
+    ]
     records = original + extra
     return records, index(records, "memory")
 
@@ -71,10 +104,12 @@ def merged_index(approved):
 def retrieve(question, approved_only=False, k=2):
     records, idx = training_index()
     if approved_only:
-        path = Path(os.getenv("SUPPLY_EXPERIENCE_DB", str(ROOT / "data/experience.sqlite")))
+        path = experience_path()
         if path.exists():
             with sqlite3.connect(path) as db:
-                approved = db.execute("SELECT id,question,ir FROM experiences WHERE approved=1 ORDER BY id").fetchall()
+                approved = db.execute(
+                    "SELECT id,question,ir FROM experiences WHERE approved=1 ORDER BY id"
+                ).fetchall()
             if approved:
                 records, idx = merged_index(tuple(approved))
     bm, matrix = idx

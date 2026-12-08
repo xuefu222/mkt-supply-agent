@@ -33,11 +33,11 @@ def equivalent(a,b):
 
 def audit(root):
     root=Path(root);project=Path(__file__).resolve().parents[1]
-    gold={r["id"]:r for r in [json.loads(x) for x in (project/"data/test120.jsonl").read_text().splitlines()]}
+    gold={r["id"]:r for r in [json.loads(x) for x in (project/"data/test120.jsonl").read_text(encoding="utf-8").splitlines()]}
     report={"scope":"Supplemental exact rational canonical-row equivalence for S4, including variable bounds and objective direction. No claims of complete algebraic equivalence. Primary JSONL scores remain unchanged.","variants":{}}
     for folder in ("mkt","mkt_extra"):
         for path in sorted((root/folder).glob("*.jsonl")):
-            rows=[json.loads(x) for x in path.read_text().splitlines() if x.strip()]
+            rows=[json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()]
             rows=[r for r in rows if r.get("category") in ("S1","S2","S3","S4") and r.get("id") in gold and "score" in r]
             if not rows:continue
             rescues=[];invalidated=[];count=0;s4=[]

@@ -6,6 +6,7 @@ import sqlite3
 import time
 from contextlib import asynccontextmanager
 from pathlib import Path
+from typing import Literal
 from uuid import uuid4
 
 from fastapi import FastAPI, Header, HTTPException
@@ -16,6 +17,7 @@ from pydantic import BaseModel, Field, SecretStr
 
 from . import demo_guard
 from .agent import make_graph
+from .experience import experience_path
 from .ir import IR
 from .llm import append_jsonl
 from .mcp_client import tools_session
@@ -32,12 +34,7 @@ def _trace_path() -> Path:
 
 
 def _experience_db() -> Path:
-    configured = os.getenv("SUPPLY_EXPERIENCE_DB")
-    if configured:
-        return Path(configured)
-    if demo_guard.public_mode():
-        return demo_guard.runtime_dir() / "experience.sqlite"
-    return ROOT / "data/experience.sqlite"
+    return experience_path()
 
 
 @asynccontextmanager
@@ -53,7 +50,10 @@ app.mount("/static", StaticFiles(directory=ROOT / "web"), name="static")
 
 @app.exception_handler(RequestValidationError)
 async def safe_validation_error(request, exc):
-    return JSONResponse(status_code=422, content={"detail": "请求参数格式不正确，请检查需求输入与接口配置。"})
+    return JSONResponse(
+        status_code=422,
+        content={"detail": "请求参数格式不正确，请检查需求输入与接口配置。"},
+    )
 
 
 @app.get("/")
@@ -63,18 +63,26 @@ def home():
 
 @app.get("/health")
 def health():
-    return {"ok": True, "scope": "synthetic supply-chain simulator", "public_mode": demo_guard.public_mode()}
+    return {
+        "ok": True,
+        "scope": "synthetic supply-chain simulator",
+        "public_mode": demo_guard.public_mode(),
+    }
 
 
 @app.get("/demo/status")
 def demo_status():
-    quota = demo_guard.Quota().status() if demo_guard.public_mode() else {
-        "day": None,
-        "timezone": "Asia/Shanghai",
-        "used": 0,
-        "limit": 0,
-        "remaining": 0,
-    }
+    quota = (
+        demo_guard.Quota().status()
+        if demo_guard.public_mode()
+        else {
+            "day": None,
+            "timezone": "Asia/Shanghai",
+            "used": 0,
+            "limit": 0,
+            "remaining": 0,
+        }
+    )
     return {
         **quota,
         "public_mode": demo_guard.public_mode(),
@@ -83,7 +91,9 @@ def demo_status():
         "allowed_base_urls": demo_guard.allowed_base_urls(),
         "model_name": os.getenv("MODEL_NAME", "qwen-plus"),
         "solver_backend": os.getenv("SOLVER_BACKEND", "highs"),
-        "retrieval_mode": "hybrid_bge_bm25" if os.getenv("EMBED_MODEL") else "bm25_light",
+        "retrieval_mode": "hybrid_bge_bm25"
+        if os.getenv("EMBED_MODEL")
+        else "bm25_light",
     }
 
 
@@ -94,10 +104,15 @@ def scenarios():
     return [{"id": r[0], "category": r[1], "question": r[2]} for r in rows]
 
 
+class HistoryMessage(BaseModel):
+    role: Literal["user", "assistant"]
+    content: str = Field(min_length=1, max_length=100000)
+
+
 class Task(BaseModel):
     question: str = Field(min_length=1, max_length=6000)
     scenario_id: str | None = None
-    history: list = Field(default_factory=list, max_length=10)
+    history: list[HistoryMessage] = Field(default_factory=list, max_length=10)
     access_code: SecretStr = Field(default=SecretStr(""), exclude=True, repr=False)
     provider: dict | None = Field(default=None, exclude=True, repr=False)
 
@@ -132,46 +147,99 @@ async def analyze(body: Task, x_access_code: str | None = Header(None)):
                     "scenario_id": body.scenario_id,
                     "mode": "full",
                     "max_repairs": 3,
-                    "history": body.history,
+                    "history": [message.model_dump() for message in body.history],
                 }
-                async for update in make_graph(app.state.session).astream(initial, {"recursion_limit": 25}, stream_mode="updates"):
+                async for update in make_graph(app.state.session).astream(
+                    initial, {"recursion_limit": 25}, stream_mode="updates"
+                ):
                     for node, values in update.items():
                         state.update(values)
-                        yield "data: " + json.dumps(
-                            {"stage": node, "attempts": state.get("attempts", 0), "status": state.get("status")},
-                            ensure_ascii=False,
-                        ) + "\n\n"
+                        yield (
+                            "data: "
+                            + json.dumps(
+                                {
+                                    "stage": node,
+                                    "attempts": state.get("attempts", 0),
+                                    "status": state.get("status"),
+                                },
+                                ensure_ascii=False,
+                            )
+                            + "\n\n"
+                        )
             identity = uuid4().hex
-            state.update(task_id=identity, question=body.question, latency_ms=(time.perf_counter() - start) * 1000)
+            state.update(
+                task_id=identity,
+                question=body.question,
+                latency_ms=(time.perf_counter() - start) * 1000,
+            )
             results[identity] = state
             append_jsonl(_trace_path(), state)
-            yield "data: " + json.dumps({"stage": "result", **state}, ensure_ascii=False) + "\n\n"
+            yield (
+                "data: "
+                + json.dumps({"stage": "result", **state}, ensure_ascii=False)
+                + "\n\n"
+            )
         except Exception as exc:
-            yield "data: " + json.dumps({"stage": "error", "message": "执行失败：" + type(exc).__name__}, ensure_ascii=False) + "\n\n"
+            yield (
+                "data: "
+                + json.dumps(
+                    {"stage": "error", "message": "执行失败：" + type(exc).__name__},
+                    ensure_ascii=False,
+                )
+                + "\n\n"
+            )
         finally:
             if quota is not None and lease is not None:
                 quota.release(lease)
 
-    return StreamingResponse(events(), media_type="text/event-stream", headers={"Cache-Control": "no-cache"})
+    return StreamingResponse(
+        events(), media_type="text/event-stream", headers={"Cache-Control": "no-cache"}
+    )
 
 
-class Relaxation(BaseModel):
+class Relaxation(ApproveBody):
     constraint_ids: list[str] = Field(min_length=1, max_length=20)
     percentage: float = Field(default=0.25, gt=0, le=2)
 
 
 @app.post("/tasks/{identity}/relax")
-def relax_task(identity: str, body: Relaxation):
+def relax_task(
+    identity: str, body: Relaxation, x_admin_token: str | None = Header(None)
+):
+    try:
+        demo_guard.verify_action_auth(
+            admin_token=x_admin_token or "",
+            access_code=body.access_code.get_secret_value(),
+            provider=body.provider,
+        )
+    except demo_guard.DemoDenied as exc:
+        raise HTTPException(exc.status, exc.message) from None
     if identity not in results:
         raise HTTPException(404, "任务不存在")
     row = results[identity]
-    ir = relax(row["ir"], body.constraint_ids, body.percentage)
-    result = solve(ir)
+    if not row.get("ir"):
+        raise HTTPException(409, "当前任务没有有效模型，无法松弛")
+    try:
+        ir = relax(row["ir"], body.constraint_ids, body.percentage)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from None
+    backend = row.get("solution", {}).get("backend") or os.getenv(
+        "SOLVER_BACKEND", "highs"
+    )
+    result = solve(ir, backend=backend)
+    if result["status"] == "infeasible":
+        from .solver import conflict
+
+        result["conflict"] = conflict(ir, backend=backend)
+    verification = verify(ir, result["values"])
     new = {
         **row,
         "ir": ir.model_dump(),
         "solution": result,
-        "verification": verify(ir, result["values"]),
+        "verification": verification,
+        "status": "ok"
+        if verification["passed"]
+        else ("infeasible" if result["status"] == "infeasible" else "failed"),
         "relaxation": {"approved_by_user": True, **body.model_dump()},
     }
     new["task_id"] = uuid4().hex
@@ -180,7 +248,7 @@ def relax_task(identity: str, body: Relaxation):
 
 
 @app.get("/tasks/{identity}/export")
-def export(identity: str, format: str = "json"):
+def export(identity: str, format: Literal["json", "csv", "python"] = "json"):
     if identity not in results:
         raise HTTPException(404, "任务不存在")
     row = results[identity]
@@ -204,7 +272,9 @@ def export(identity: str, format: str = "json"):
         return Response(
             source,
             media_type="text/plain",
-            headers={"Content-Disposition": "attachment; filename=reproduce_decision.py"},
+            headers={
+                "Content-Disposition": "attachment; filename=reproduce_decision.py"
+            },
         )
     return Response(
         json.dumps(row, ensure_ascii=False, indent=2),
@@ -220,10 +290,14 @@ def approve(
     x_admin_token: str | None = Header(None),
     x_access_code: str | None = Header(None),
 ):
-    code = (body.access_code.get_secret_value() if body else "") or (x_access_code or "")
+    code = (body.access_code.get_secret_value() if body else "") or (
+        x_access_code or ""
+    )
     provider = body.provider if body else None
     try:
-        demo_guard.verify_action_auth(admin_token=x_admin_token or "", access_code=code, provider=provider)
+        demo_guard.verify_action_auth(
+            admin_token=x_admin_token or "", access_code=code, provider=provider
+        )
     except demo_guard.DemoDenied as exc:
         raise HTTPException(exc.status, exc.message) from None
     if identity not in results:
@@ -234,6 +308,11 @@ def approve(
     path = _experience_db()
     path.parent.mkdir(parents=True, exist_ok=True)
     with sqlite3.connect(path) as db:
-        db.execute("CREATE TABLE IF NOT EXISTS experiences(id INTEGER PRIMARY KEY,question TEXT,ir TEXT,approved INTEGER,created REAL)")
-        db.execute("INSERT INTO experiences(question,ir,approved,created) VALUES(?,?,1,?)", (row["question"], json.dumps(row["ir"]), time.time()))
+        db.execute(
+            "CREATE TABLE IF NOT EXISTS experiences(id INTEGER PRIMARY KEY,question TEXT,ir TEXT,approved INTEGER,created REAL)"
+        )
+        db.execute(
+            "INSERT INTO experiences(question,ir,approved,created) VALUES(?,?,1,?)",
+            (row["question"], json.dumps(row["ir"]), time.time()),
+        )
     return {"approved": True, "scope": "人工批准经验；未自动宣称在留出集上有效"}

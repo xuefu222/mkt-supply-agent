@@ -8,7 +8,7 @@ from supply.streaming import stream_complete
 from supply.llm import append_jsonl,parse_json
 ROOT=Path(__file__).resolve().parents[1]
 async def main(args):
-    rows=[json.loads(x) for x in (ROOT/"data/test120.jsonl").read_text().splitlines()]
+    rows=[json.loads(x) for x in (ROOT/"data/test120.jsonl").read_text(encoding="utf-8").splitlines()]
     cases=[c for kind in ("S1","S2","S3") for c in [r for r in rows if r["category"]==kind][:10]]
     out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
     for mode in ("standard","guided"):
