@@ -1,0 +1,12 @@
+{
+  "n": 150,
+  "passed": 150,
+  "gurobi_version": [
+    13,
+    0,
+    3
+  ],
+  "platform": "Windows-11-10.0.22631-SP0",
+  "scope": "real solver agreement on canonical IR, independent of LLM-generated IR; local Windows backend verification",
+  "data_sha256": "710fdd200fa8a97799594ef26b992e5e1456beb5bd91bc5566b282acfa9e7c8e"
+}

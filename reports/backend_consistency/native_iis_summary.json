@@ -1,0 +1,5 @@
+{
+  "n": 20,
+  "passed": 20,
+  "scope": "Gurobi computeIIS validated independently with HiGHS; not a minimum-cardinality claim"
+}

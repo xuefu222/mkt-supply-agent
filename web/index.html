@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>应用 MKT · 供应链决策工作台</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/plotly.min.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><span>M</span>应用 MKT</div>
+  <div class="header-meta">
+    <span id="quota-pill" class="pill">服务检测中...</span>
+    <span class="muted">供应链决策工作台 · 数学核验可追溯</span>
+  </div>
+</header>
+<main>
+  <div class="intro">
+    <h1>从业务需求，到可复核的决策。</h1>
+    <div class="muted">自然语言建模 → MCP 工具取数 → 范式检索 → 结构化 IR → HiGHS 真实求解 → 独立验算与 IIS 无解诊断。</div>
+  </div>
+
+  <section id="access-bar" class="access-bar hidden">
+    <div class="access-row">
+      <div class="access-field">
+        <label for="access-code">体验口令（简历附带 · 仅存当前页面内存）</label>
+        <input id="access-code" type="password" autocomplete="off" placeholder="输入体验口令后即可生成求解方案、多轮修改及批准经验">
+      </div>
+      <div class="access-info">
+        <div id="access-hint" class="muted">使用共享模型额度需填写体验口令；今日额度按北京时间自然日统计。</div>
+      </div>
+    </div>
+    <details class="byok-details">
+      <summary>或使用自己的 OpenAI 兼容模型接口（不扣共享额度、无需口令）</summary>
+      <div class="byok-grid">
+        <label>官方接口地址
+          <select id="byok-url"></select>
+        </label>
+        <label>模型名称
+          <input id="byok-model" value="qwen-plus" placeholder="如 qwen-plus / deepseek-chat">
+        </label>
+        <label>API Key（仅当前页面内存，刷新即清空）
+          <input id="byok-key" type="password" autocomplete="off" placeholder="sk-...">
+        </label>
+      </div>
+      <button id="byok-clear" class="secondary" type="button">清除我的接口信息</button>
+      <span id="byok-state" class="muted"></span>
+    </details>
+  </section>
+
+  <div class="workspace">
+    <section class="panel">
+      <h2>制定经营方案</h2>
+      <div class="chips" id="quick-cats">
+        <button class="chip" data-cat="S1" type="button">S1 库存补货</button>
+        <button class="chip" data-cat="S2" type="button">S2 多仓调拨</button>
+        <button class="chip" data-cat="S3" type="button">S3 促销预算</button>
+        <button class="chip" data-cat="S4" type="button">S4 无解冲突（体验 IIS 松弛）</button>
+      </div>
+      <label>加载模拟场景
+        <select id="scenario"></select>
+      </label>
+      <label>需求与业务约束
+        <textarea id="question" style="min-height:190px"></textarea>
+      </label>
+      <button id="run">生成并核验方案</button>
+      <button id="followup" class="secondary">保留上下文继续修改</button>
+      <div class="notice">原始需求的完整性仍需人工确认；界面核验的是模型中已表达的数学约束。离线评测另用独立标准约束核对。</div>
+      <div id="messages" class="messages" style="height:140px"></div>
+      <h3>逐节点执行记录</h3>
+      <div id="events" class="log"></div>
+    </section>
+
+    <aside class="panel">
+      <h2>决策结果</h2>
+      <div class="cards">
+        <div class="card"><span>求解状态</span><strong id="status">—</strong></div>
+        <div class="card"><span>目标值</span><strong id="objective">—</strong></div>
+        <div class="card"><span>约束验算</span><strong id="verified">—</strong></div>
+      </div>
+      <div id="chart" class="chart"></div>
+      <div id="conflict" class="approval hidden">
+        <strong>模型不可行：需要调整业务约束（IIS 冲突诊断）</strong>
+        <p id="conflict-text"></p>
+        <label>允许放宽的约束编号（逗号分隔）
+          <input id="relax-ids">
+        </label>
+        <button id="relax">批准放宽 25% 并重算</button>
+      </div>
+      <div id="exports" class="hidden">
+        <button id="csv" class="secondary">导出 CSV</button>
+        <button id="python" class="secondary">导出复现代码</button>
+        <button id="json" class="secondary">导出完整审计</button>
+      </div>
+      <details open>
+        <summary>结构化 IR 与逐条核验</summary>
+        <pre id="raw">尚未执行</pre>
+      </details>
+      <details>
+        <summary>人工批准并沉淀经验</summary>
+        <label>管理员令牌（本机模式必填；公网演示模式填上方体验口令即可）
+          <input id="admin" type="password" placeholder="管理员令牌（本机模式）" autocomplete="off">
+        </label>
+        <button id="approve" class="secondary">批准当前方案</button>
+        <div id="approval-state" class="muted"></div>
+      </details>
+    </aside>
+  </div>
+
+  <footer>HiGHS / Gurobi 13.0.3 双求解器 150/150 一致核验 · 120 题主测 SFT 96.7% / RFT &amp; DPO 100.0% · 20 题 IIS 冲突定位 F1 1.00</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "attempted_budget": 192,
+  "accepted": 166,
+  "source": "real SFT model rollouts, solver filtered",
+  "scope": "RFT supervised training; not online RLVR",
+  "sha256": "acfb90625ec0e5ee200b6c42ad7f2d6cf7a35bb12c39c15a9bcdd764e923a507"
+}

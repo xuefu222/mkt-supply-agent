@@ -1,0 +1,10 @@
+{
+  "n": 30,
+  "sha256": "69dd0b15ba39deea0d192d4d50e4402c140accd0460a4ea879a1d9658ad2c922",
+  "sizes": {
+    "inventory_variables": 18,
+    "transport_variables": 9,
+    "promotion_variables": 12
+  },
+  "scope": "unseen dimension and inventory fixed-order-cost/shortage structure; not used for training or selecting prompts"
+}

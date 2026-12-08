@@ -1,0 +1,16 @@
+{
+  "sft_train": {
+    "n": 9000,
+    "sha256": "24017d076bfbc65da542727871495d7f2a8bc8bfc11fa2b99a96f0ad57db036a",
+    "oracle_checked": 9000
+  },
+  "sft_valid": {
+    "n": 1000,
+    "sha256": "47d816396351c41faf3e9e7f5bebd5f9aea0aaca8570153f169918058757c261",
+    "oracle_checked": 1000
+  },
+  "dpo_train": {
+    "n": 384,
+    "origin": "solver-verified deterministic perturbations, not on-policy RL"
+  }
+}

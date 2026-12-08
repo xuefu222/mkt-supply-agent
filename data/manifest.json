@@ -1,0 +1,10 @@
+{
+  "files": {
+    "holdout25.jsonl": "d24b06eadb555d88c5cef988232cbbf7e466c747e0fc8cfcc6714dca44a15b3a",
+    "test120.jsonl": "0bee8bb93de9f7be3f52b96fb47f2a617cb9abd01ec2aaa8205d2b5031463568",
+    "train9000.jsonl": "c4909d7897775b14139059647aed3057dc1bc5af1fe80d9392c2bcff8cf0ee97",
+    "valid1000.jsonl": "28efe91e43542ea53fddfe57b102a3eae3f5d83c9583a04a4a4dfa578c078626"
+  },
+  "source": "seeded synthetic; no company production data",
+  "split_rule": "disjoint numeric instance seeds; shared task families, NOT out-of-distribution generalization"
+}
